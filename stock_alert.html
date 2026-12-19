@@ -7,7 +7,7 @@
       <br>It runs automatically on a regular schedule and sends an e-mail alert when a stock price hits a target.
       <br><br>But why bother doing this? Because most brokerages only allow you to keep a stock alert for six months. 
       <br>Some stocks take longer to recover.
-      <br><br>This code has now been updated to track 8 tickers. It uses GitHub secrets (system variables).
+      <br><br>The code has now been updated to track 8 tickers.
     </p>
   
     <h3>⚙️ How it works</h3>
@@ -16,7 +16,7 @@
       <li>Fetches live stock data using <code>yfinance</code></li>
       <li>Evaluates custom price targets securely stored in GitHub Secrets</li>
       <li>Sends e-mail alerts via Gmail SMTP</li>
-      <li>Also sends e-mail to alert that code had errors (if major issues occur).</li>
+      <li>Also sends e-mail to alert if the code had errors.</li>
       <li>No server management required (fully serverless execution on GitHub infrastructure)</li>
     </ul>
   
